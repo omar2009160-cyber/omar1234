@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الحجز</title>
+<link rel="stylesheet" href="../styles/main.css">
+<script src="../scripts/main.js"></script>
+</head>
+
+<body>
+
+<div class="topbar">حجز إقامة</div>
+
+<div class="container">
+
+<form class="form-box" onsubmit="return bookDog()">
+
+<input id="guest" type="text" placeholder="الاسم" required>
+
+<input id="mobile" type="tel" placeholder="رقم الهاتف" required>
+
+<select id="plan">
+<option>الخطة اليومية</option>
+<option>الخطة الأسبوعية</option>
+<option>الخطة الشهرية</option>
+</select>
+
+<input id="day" type="date">
+
+<textarea id="extra" placeholder="ملاحظات"></textarea>
+
+<button class="submit-btn">إرسال الحجز</button>
+
+</form>
+
+</div>
+
+<div class="site-footer">Paw Resort</div>
+
+</body>
+</html>
